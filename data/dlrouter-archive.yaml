@@ -8,7 +8,7 @@ certDataPath: /scripts/redirect-config/certdata.txt
 bind: ':8082'
 
 # Reload authorization key
-reloadKey: 561fe197129e827f5598da28a268e924
+reloadKey: 5cb274fb910a4660831d2d0eb726e589
 
 # LRU Cache Size (in items)
 cacheSize: 2048

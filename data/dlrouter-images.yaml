@@ -9,7 +9,7 @@ bind: ':8081'
 enableProfiler: true
 
 # Reload authorization key
-reloadKey: 2b0a22f412861f2d9a64c43abca275fd
+reloadKey: 0f169d323141bbd33edfbfe1d94ad3c8
 
 # LRU Cache Size (in items)
 cacheSize: 2048
