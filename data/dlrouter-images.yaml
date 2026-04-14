@@ -9,7 +9,7 @@ bind: ':8081'
 enableProfiler: true
 
 # Reload authorization key
-reloadKey: 7b948f8f9bc868a9ec1d2c34ee9fe5ac
+reloadKey: da3bd4556e26206ade873728ea8ce7e7
 
 # LRU Cache Size (in items)
 cacheSize: 2048
@@ -61,14 +61,4 @@ servers:
           - RU
     latitude: 50.4547
     longitude: 30.5238
-    weight: 10
-
-  # Europe/Copenhagen - 1000 Mbit/s
-  - server: mirrors.c0urier.net/linux/armbian/dl/
-    rules:
-      - field: location.country.iso_code
-        not_in:
-          - RU
-    latitude: 56.0656
-    longitude: 12.2851
     weight: 10
