@@ -7,7 +7,7 @@ dl_map: /scripts/redirect-config/all-images.json
 certDataPath: /scripts/redirect-config/certdata.txt
 
 # Reload authorization key
-reloadKey: e4724603d6bcc69b6a211154b5df33da
+reloadKey: 62746d28fe2c2bcbb44d9118aa1ab58b
 
 # LRU Cache Size (in items)
 cacheSize: 2048
@@ -52,6 +52,12 @@ servers:
   - server: imola.armbian.com/apt/
     latitude: 46.081638
     longitude: 14.526054
+    weight: 10
+
+  # Europe/Copenhagen - 20000 Mbit/s
+  - server: mirrors.dotsrc.org/armbian-apt/
+    latitude: 55.6802
+    longitude: 12.5892
     weight: 10
 
   # Europe/Moscow - 2000 Mbit/s
