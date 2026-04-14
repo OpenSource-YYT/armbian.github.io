@@ -7,7 +7,7 @@ dl_map: /scripts/redirect-config/all-images.json
 certDataPath: /scripts/redirect-config/certdata.txt
 
 # Reload authorization key
-reloadKey: 08eaeab9812ff012c8f57e5b1e266c5e
+reloadKey: 50ad629d84759fafdc607a92ce4f5852
 
 # LRU Cache Size (in items)
 cacheSize: 2048
